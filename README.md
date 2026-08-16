@@ -1,3 +1,5 @@
+
+
 # Suomidev 
 
 > Like Hacker News, but for Finns.
@@ -11,7 +13,7 @@
 Start Phoenix server:
 
   * Install dependencies with `mix deps.get`
-  * Create and migrate your database with `mix ecto.setup`
+  * Create and migrate your database with `mix ecto.setup` (start the provided PostgreSQL database with `docker-compose up -d db` first)
   * Install Node.js dependencies with `npm install` inside the `assets` directory
   * Start Phoenix endpoint with `mix phx.server`
 
